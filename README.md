@@ -1,5 +1,7 @@
 # Neural Networks: Zero to Hero
 
-Following the first video in Karpathy's neural networks course.
+[https://youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ&si=8uCbJc9cnsbKhg1W
+](https://youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ&si=8uCbJc9cnsbKhg1W)
 
-Read my notes on it [here](https://sidmaji.github.io/notes/neural-networks-zero-to-hero-part-1).
+Notes
+- [Part 1](https://sidmaji.github.io/notes/neural-networks-zero-to-hero-part-1)
